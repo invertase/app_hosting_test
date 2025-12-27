@@ -19,5 +19,5 @@ env:
 
   # Configure secrets
   # See https://firebase.google.com/docs/app-hosting/configure#secret-parameters
-  # - variable: API_KEY
+  # - variable: AIzaSyDT-Ln4cJrjXh_eSIIywpc8QhatcUqQOeQ
   #   secret: myApiKeySecret
